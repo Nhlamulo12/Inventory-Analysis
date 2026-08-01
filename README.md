@@ -12,7 +12,7 @@ Manual cycle counts for 45 SKUs took 4+ hours in Excel. We were missing overcoun
 4. **Automation**: Python script to generate report in 1 click
 
 ## Key Results
-- Identified **+6,888 pcs overcount** worth $XXX
+- Identified **+6,888 pcs overcount** worth R300k
 - Flagged **-79 pcs stockout risk** on critical SKUs  
 - Reduced manual reporting time by **70%**
 - Top issue: `BIN_A12` had 22% of all variance
